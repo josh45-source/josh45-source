@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Josh 👋
 
-<!--
-**josh45-source/josh45-source** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an open source developer from Uganda, building tools for data visualization and analysis in R. I care about clean APIs, tidy data workflows, and making complex data easier to work with.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Glyph](https://github.com/josh45-source/glyph)** — A next-generation grammar of interactive graphics for R.
+- **[ggvariant](https://github.com/josh45-source/ggvariant)** — Tidy, ggplot2-native visualization for genomic variants.
+
+## Support My Work
+
+If you find my projects useful, consider supporting their development:
+
+[![Support on Patreon](https://img.shields.io/badge/Patreon-Support-f96854?logo=patreon&logoColor=white)](https://www.patreon.com/cw/Joshfarm)
