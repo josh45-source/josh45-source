@@ -11,4 +11,4 @@ I'm an open source developer from Uganda, building tools for data visualization 
 
 If you find my projects useful, consider supporting their development:
 
-[![Support on Patreon](https://img.shields.io/badge/Patreon-Support-f96854?logo=patreon&logoColor=white)](https://www.patreon.com/cw/Joshfarm)
+[![Support on Patreon](https://img.shields.io/badge/Patreon-Support-f96854?logo=patreon&logoColor=white)](https://www.patreon.com/c/Joshfarm/membership)
